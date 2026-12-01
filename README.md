@@ -1,4 +1,4 @@
-# Trend Lab
+# TrendLab
 
 A local-first dashboard for researching creator Reels and emerging GitHub projects, then turning useful patterns into grounded Keolgen build ideas.
 

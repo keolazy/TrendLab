@@ -1,4 +1,4 @@
-/* Trend Lab · Field Notes visual direction */
+/* TrendLab · Field Notes visual direction */
 :root{--bg:#f3efe6;--paper:#fffaf1;--ink:#28261f;--muted:#81796d;--line:#e6dece;--blue:#b94e2e;--blue-soft:#f7e7dc;--green:#5f8062;--green-soft:#e7eee3;--orange:#bd6a3d;--shadow:0 8px 24px rgba(62,48,31,.055)}
 body{background:#f3efe6;color:#28261f}
 .sidebar{background:#f8f4eb;border-color:#e4dbca}
