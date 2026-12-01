@@ -42,7 +42,7 @@
         </header>
 
         <section class="view active-view" id="view-overview" data-title="Overview">
-          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>CREATOR INTELLIGENCE <span class="badge badge-reference">REFERENCE CAPTURE</span></div><h1>Signal over noise<span class="heading-period">.</span></h1><p class="page-description">Find patterns worth testing. Build from what you learn.</p></div><button class="outline-button" id="source-button"><span>⊙</span> Data sources</button></div>
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>CREATOR INTELLIGENCE <span class="badge badge-reference">REFERENCE CAPTURE</span></div><h1>Patterns worth testing<span class="heading-period">.</span></h1><p class="page-description">Find a useful signal. Try it in something you’re building.</p></div><button class="outline-button" id="source-button"><span>⊙</span> Data sources</button></div>
           <div class="notice-bar"><span class="notice-icon">i</span><span><b>Reference snapshot, not live research.</b> These figures and post details were read from the screenshots you shared. No creators have been scraped yet.</span><button id="dismiss-notice" aria-label="Dismiss note">×</button></div>
 
           <div class="stat-grid">
@@ -62,7 +62,7 @@
             <article class="panel repos-callout"><div class="repo-orbit">⌘</div><div><span class="panel-kicker">EMERGING REPOS</span><h3>Find something worth building with.</h3><p>GitHub discovery is ready for a public search connector. No repository results are seeded as fact.</p><button class="small-button" data-go="repos">Open GitHub radar <span>↗</span></button></div><span class="connector-chip"><i></i>NOT CONNECTED</span></article>
             <article class="panel weekly-focus"><div class="focus-head"><span class="panel-kicker">KEOLGEN FILTER</span><span class="spark">✳</span></div><h3>Make it useful.<br />Make it real.</h3><p>Use the pattern as a starting point. The post idea comes from what you actually tried.</p><button class="text-link" data-go="ideas">Turn a signal into an idea ↗</button></article>
           </div>
-          <footer class="page-footer"><span>Keolgen Signal Desk</span><span>Local workspace <i></i> Data provenance stays visible</span></footer>
+          <footer class="page-footer"><span>Trend Lab · Keolgen</span><span>Local workspace <i></i> Data provenance stays visible</span></footer>
         </section>
 
         <section class="view" id="view-creators" data-title="Creators">
@@ -72,7 +72,7 @@
           <div class="creator-toolbar"><div class="search-box"><span>⌕</span><input id="creator-search" type="search" placeholder="Find a creator…" /></div><span class="creator-source">ORDER PRESERVED FROM SOURCE PANELS</span></div>
           <div class="creator-list panel" id="creator-list"></div>
           <div class="panel-foot creator-foot"><span>Source numbers are reproduced as shown. The account leaderboard does not label its unit; no cross-creator performance conclusion is drawn.</span><button class="text-link" data-go="pipeline">Configure collection ↗</button></div>
-          <footer class="page-footer"><span>Creator accounts are configurable after the local collection connector is added.</span><span>Keolgen Signal Desk <i></i> Keep source and collection date attached</span></footer>
+          <footer class="page-footer"><span>Creator accounts are configurable after the local collection connector is added.</span><span>Trend Lab · Keolgen <i></i> Keep source and collection date attached</span></footer>
         </section>
 
         <section class="view" id="view-reels" data-title="Creator posts">
@@ -89,7 +89,7 @@
           <div class="repo-summary-row"><div class="repo-summary"><span>RESULTS</span><b id="repo-result-total">0</b><small>from connected public search</small></div><div class="repo-summary"><span>LAST CHECK</span><b>Not run</b><small>No repo data imported yet</small></div><div class="repo-summary"><span>AI COST</span><b>No model calls</b><small>Summaries run only after selecting a repo</small></div></div>
           <div class="repo-search-panel panel"><div class="repo-search-icon">⌘</div><div class="repo-search-content"><span class="panel-kicker">REPO DISCOVERY</span><h2>Look for tools to try, not tools to list.</h2><p>When connected, searches will rank recent repositories by growth, activity, and fit with your current builds. An LLM summary is optional and runs only on repos you choose to inspect.</p><div class="repo-query-row"><input id="repo-query" type="text" value="generative AI developer tools" aria-label="Repository search query" /><button id="repo-search-button" class="run-button">Search public repos <span>↗</span></button></div><span class="source-hint"><i></i> GitHub API connector is a placeholder; no credentials or network calls are active.</span></div></div>
           <div class="empty-state repo-empty" id="repo-empty"><div class="empty-icon">⌘</div><h3>No repository research yet</h3><p>That’s intentional: this view contains no invented repo names, stars, or growth numbers. Connect public search when you’re ready.</p><button class="outline-button" id="pipeline-from-repos">View pipeline setup</button></div>
-          <footer class="page-footer"><span>Repo freshness and star deltas will use GitHub collection timestamps after connection.</span><span>Keolgen Signal Desk <i></i> Build what you understand</span></footer>
+          <footer class="page-footer"><span>Repo freshness and star deltas will use GitHub collection timestamps after connection.</span><span>Trend Lab · Keolgen <i></i> Build what you understand</span></footer>
         </section>
 
         <section class="view" id="view-pipeline" data-title="Pipeline">
@@ -106,7 +106,7 @@
           <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>BUILD NOTES → CONTENT</div><h1>Keolgen ideas<span class="heading-period">.</span></h1><p class="page-description">A signal becomes a post when it meets a real build, result, or lesson.</p></div><button class="outline-button" id="add-idea-button"><span>＋</span> Add idea</button></div>
           <div class="idea-principle"><span class="principle-mark">✳</span><div><b>“Cool generation / building”</b><p>Faceless. Useful. Specific to what Keolgen actually tried. No forced follow ask; a free resource can be an honest optional exchange.</p></div></div>
           <div class="idea-columns"><div class="idea-column"><div class="column-heading"><span class="column-dot blue-dot"></span><b>Signals to explore</b><span id="idea-signal-count">2</span></div><div id="signal-ideas"></div></div><div class="idea-column"><div class="column-heading"><span class="column-dot green-dot"></span><b>My experiments</b><span>0</span></div><div class="idea-empty"><span>↗</span><p>Log what you actually build here. Ideas move into drafts once there’s a real experiment or result to show.</p><button id="add-experiment" class="text-link">Add a build note +</button></div></div></div>
-          <footer class="page-footer"><span>AI can draft structure and captions; claims and outcomes need your check.</span><span>Keolgen Signal Desk <i></i> Build first, explain clearly</span></footer>
+          <footer class="page-footer"><span>AI can draft structure and captions; claims and outcomes need your check.</span><span>Trend Lab · Keolgen <i></i> Build first, explain clearly</span></footer>
         </section>
       </main>
     </div>
