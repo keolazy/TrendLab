@@ -50,6 +50,7 @@ body{background:#f3efe6;color:#28261f}
 .toast{background:#342d26}
 @media(max-width:760px){.sidebar{background:#f8f4eb}}
 .account-name,.hook-lead{color:#a94329}
+.stat-card>strong.account-name,.stat-card>strong.hook-lead{color:#a94329}
 .hook-fill{background:linear-gradient(90deg,#a94329,#d98b59)}
 .hook-track{background:#eee3d4}
 .nav-item.active .nav-icon{color:#9e442b}
