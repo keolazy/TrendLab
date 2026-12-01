@@ -1,0 +1,51 @@
+/* Trend Lab · Field Notes visual direction */
+:root{--bg:#f3efe6;--paper:#fffaf1;--ink:#28261f;--muted:#81796d;--line:#e6dece;--blue:#b94e2e;--blue-soft:#f7e7dc;--green:#5f8062;--green-soft:#e7eee3;--orange:#bd6a3d;--shadow:0 8px 24px rgba(62,48,31,.055)}
+body{background:#f3efe6;color:#28261f}
+.sidebar{background:#f8f4eb;border-color:#e4dbca}
+.brand-mark{background:#b94e2e}
+.brand-name{color:#28261f}
+.brand-sub,.nav-label,.panel-kicker,.eyebrow,.stat-top,.tiny-tag,.panel-foot,.section-meta,.creator-source{letter-spacing:.09em}
+.workspace-switch{background:#f0e9dc;border-color:#e3d8c5}
+.workspace-avatar,.profile-avatar{background:#f0d9c8;color:#9f452a}
+.nav-item{color:#736d62}
+.nav-item.active{background:#f0e4d2;color:#8e3f27}
+.nav-item:hover{background:#f3eadc;color:#9f452a}
+.nav-count{background:#eee4d6;color:#786e60}
+.topbar{background:rgba(243,239,230,.94);border-color:#e6dece}
+.run-button,.small-button{background:#a94329;border-color:#a94329;color:#fffaf1}
+.run-button:hover,.small-button:hover{background:#913820}
+.outline-button,.filter-button{background:#fffaf1;border-color:#e3d9c8;color:#514a40}
+.stat-card,.panel,.creator-summary,.creator-list,.repo-summary,.idea-column{background:#fffaf1;border-color:#e7dece;box-shadow:var(--shadow)}
+.stat-icon.blue,.repo-orbit{background:#f5e3d6;color:#ac492c}
+.stat-icon.violet{background:#eee7d8;color:#766249}
+.stat-icon.green{background:#e7eee3;color:#5f8062}
+.badge-reference{background:#f5e4d5;color:#9c482e}
+.notice-bar{background:#f6eadd;border-color:#ecd5bf;color:#77513e}
+.notice-icon{background:#b94e2e;color:#fff}
+.hook-row:hover,.featured-post:hover{background:#fbf1e7}
+.hook-bar span,.gate-meter>span,.gate-meter i{background:#bb5534}
+.text-link,.creator-open{color:#a94329}
+.mini-poster{background:linear-gradient(145deg,#78452f,#d69361)}
+.mini-poster.orange-poster{background:linear-gradient(145deg,#654b35,#d5a06b)}
+.mini-poster.green-poster{background:linear-gradient(145deg,#355544,#83a17e)}
+.weekly-focus{background:#e9eee1}
+.repo-orbit{background:#f4e5d6;color:#a94329}
+.search-box,.filter-controls select,.signal-card{background:#fffaf1;border-color:#e6dece}
+.reel-poster{background:#68442f}
+.hook-pill{background:#f5e5d7;color:#9f452a}
+.score-pill{background:#f0eadc;color:#765f3e}
+.creator-name i{background:#f2e3d5;color:#9f452a}
+.creator-row:not(.creator-row-header):hover{background:#fbf2e8}
+.pipeline-note,.idea-principle{background:#e9eee3;border-color:#dbe4d5}
+.stage-card{background:#fffaf1;border-color:#e6dece}
+.gate-pill{background:#f5e4d5;color:#9f452a}
+.signal-type{color:#a94329}
+.signal-card:hover{border-color:#dcae92}
+.modal-backdrop{background:rgba(42,34,26,.56)}
+.detail-modal{background:#fffaf1}
+.modal-preview{background:#332b25}
+.modal-preview .poster-art{background:linear-gradient(145deg,#594132,#b96a42)}
+.modal-preview.poster-orange .poster-art{background:linear-gradient(145deg,#67432f,#d1965d)}
+.modal-preview.poster-green .poster-art{background:linear-gradient(145deg,#344b3b,#7c9879)}
+.toast{background:#342d26}
+@media(max-width:760px){.sidebar{background:#f8f4eb}}

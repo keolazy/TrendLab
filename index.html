@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4efe4" />
+    <title>Trend Lab · Keolgen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="field-notes.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#overview" aria-label="Trend Lab home">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-name">Trend Lab<span class="brand-sub">KEOLGEN RESEARCH</span></span>
+        </a>
+        <div class="workspace-switch"><span class="workspace-avatar">K</span><span><b>Keolgen lab</b><small>Personal workspace</small></span><span class="chevron">⌄</span></div>
+        <p class="nav-label">RESEARCH</p>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="#overview" data-view="overview" class="nav-item active"><span class="nav-icon">◫</span>Overview</a>
+          <a href="#creators" data-view="creators" class="nav-item"><span class="nav-icon">◎</span>Creators<span class="nav-count">12</span></a>
+          <a href="#reels" data-view="reels" class="nav-item"><span class="nav-icon">▷</span>Creator posts<span class="nav-count" id="reel-count-nav">3</span></a>
+          <a href="#repos" data-view="repos" class="nav-item"><span class="nav-icon">⌘</span>GitHub radar<span class="nav-dot"></span></a>
+          <a href="#pipeline" data-view="pipeline" class="nav-item"><span class="nav-icon">⌁</span>Pipeline</a>
+          <a href="#ideas" data-view="ideas" class="nav-item"><span class="nav-icon">✳</span>Keolgen ideas</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="cost-card"><div class="cost-heading"><span>API SPEND</span><span class="status-dot muted"></span></div><strong>Not connected</strong><p>Cost tracking starts when providers are connected.</p><div class="cost-meter"><span></span></div><small>Target: keep research lean</small></div>
+          <button class="profile-button" type="button"><span class="profile-avatar">K</span><span><b>Keolgen</b><small>Builder workspace</small></span><span class="more">···</span></button>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb"><span>Keolgen lab</span><span class="slash">/</span><b id="crumb-current">Overview</b></div>
+          <div class="topbar-actions"><span class="data-status"><i></i><span id="freshness-label">Reference data · stale</span></span><button class="icon-button" id="help-button" title="About this dashboard" aria-label="About this dashboard">?</button><button class="run-button" id="run-button"><span>↻</span> Run research</button></div>
+        </header>
+
+        <section class="view active-view" id="view-overview" data-title="Overview">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>CREATOR INTELLIGENCE <span class="badge badge-reference">REFERENCE CAPTURE</span></div><h1>Signal over noise<span class="heading-period">.</span></h1><p class="page-description">Find patterns worth testing. Build from what you learn.</p></div><button class="outline-button" id="source-button"><span>⊙</span> Data sources</button></div>
+          <div class="notice-bar"><span class="notice-icon">i</span><span><b>Reference snapshot, not live research.</b> These figures and post details were read from the screenshots you shared. No creators have been scraped yet.</span><button id="dismiss-notice" aria-label="Dismiss note">×</button></div>
+
+          <div class="stat-grid">
+            <article class="stat-card"><div class="stat-top"><span>REELS IN SNAPSHOT</span><span class="stat-icon blue">▷</span></div><strong id="stat-reels">121</strong><div class="stat-bottom"><span>Across 13 accounts</span><span class="tiny-tag">SOURCE SNAPSHOT</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span>COMBINED VIEWS</span><span class="stat-icon violet">◉</span></div><strong id="stat-views">7,064,826</strong><div class="stat-bottom"><span>As displayed in reference</span><span class="tiny-tag">JUL 03, 2026</span></div></article>
+            <article class="stat-card top-account-card"><div class="stat-top"><span>TOP ACCOUNT</span><span class="stat-icon orange">↗</span></div><strong class="account-name">@nateherkai</strong><div class="stat-bottom"><span>2,579,408 views in screenshot</span><button class="text-link" data-go="reels">View posts ↗</button></div></article>
+            <article class="stat-card"><div class="stat-top"><span>LEADING HOOK STYLE</span><span class="stat-icon green">✳</span></div><strong class="hook-lead">Contrarian claim</strong><div class="stat-bottom"><span>35 posts in reference set</span><button class="text-link" data-filter-hook="contrarian-claim">Explore hook ↗</button></div></article>
+          </div>
+
+          <div class="section-heading"><div><h2>What’s working in the sample</h2><p>Counts shown in the source dashboard · 121 Reels · one capture date</p></div><span class="section-meta"><span class="legend-dot"></span>Posts tagged by hook</span></div>
+          <div class="analysis-grid">
+            <article class="panel hook-panel"><div class="panel-head"><div><span class="panel-kicker">HOOK STYLES IN THE WILD</span><h3>Patterns in the reference set</h3></div><span class="panel-menu">···</span></div><div class="hook-list" id="hook-list"></div><div class="panel-foot"><span>Taxonomy labels from screenshot</span><span>n = 121</span></div></article>
+            <article class="panel top-post-panel"><div class="panel-head"><div><span class="panel-kicker">HIGH-VIEW EXAMPLES · SOURCE SET</span><h3>Worth a closer look</h3></div><button class="text-link" data-go="reels">All posts ↗</button></div><div class="featured-posts" id="featured-posts"></div><div class="panel-foot"><span>Raw counts only; no creator baseline</span><span>Views ≠ quality</span></div></article>
+          </div>
+
+          <div class="bottom-grid">
+            <article class="panel repos-callout"><div class="repo-orbit">⌘</div><div><span class="panel-kicker">EMERGING REPOS</span><h3>Find something worth building with.</h3><p>GitHub discovery is ready for a public search connector. No repository results are seeded as fact.</p><button class="small-button" data-go="repos">Open GitHub radar <span>↗</span></button></div><span class="connector-chip"><i></i>NOT CONNECTED</span></article>
+            <article class="panel weekly-focus"><div class="focus-head"><span class="panel-kicker">KEOLGEN FILTER</span><span class="spark">✳</span></div><h3>Make it useful.<br />Make it real.</h3><p>Use the pattern as a starting point. The post idea comes from what you actually tried.</p><button class="text-link" data-go="ideas">Turn a signal into an idea ↗</button></article>
+          </div>
+          <footer class="page-footer"><span>Keolgen Signal Desk</span><span>Local workspace <i></i> Data provenance stays visible</span></footer>
+        </section>
+
+        <section class="view" id="view-creators" data-title="Creators">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>CREATOR WATCHLIST <span class="badge badge-reference">REFERENCE CAPTURE</span></div><h1>Creators to study<span class="heading-period">.</span></h1><p class="page-description">Keep the sources visible. Compare creators against their own history once collection is connected.</p></div><button class="outline-button" id="add-creator"><span>＋</span> Add creator</button></div>
+          <div class="notice-bar"><span class="notice-icon">i</span><span><b>12 creator names are readable in the screenshots.</b> The source overview says 13 accounts, so one name is not visible here. These are research sources, not an endorsement list.</span></div>
+          <div class="creator-summary-row"><div class="creator-summary"><span>NAMED IN SOURCE</span><b>12 <small>of 13</small></b></div><div class="creator-summary"><span>LIVE SOURCES</span><b>0</b><small>Nothing is being scraped</small></div><div class="creator-summary"><span>LAST OBSERVED</span><b>03 Jul 2026</b><small>Reference screenshot · stale</small></div></div>
+          <div class="creator-toolbar"><div class="search-box"><span>⌕</span><input id="creator-search" type="search" placeholder="Find a creator…" /></div><span class="creator-source">ORDER PRESERVED FROM SOURCE PANELS</span></div>
+          <div class="creator-list panel" id="creator-list"></div>
+          <div class="panel-foot creator-foot"><span>Source numbers are reproduced as shown. The account leaderboard does not label its unit; no cross-creator performance conclusion is drawn.</span><button class="text-link" data-go="pipeline">Configure collection ↗</button></div>
+          <footer class="page-footer"><span>Creator accounts are configurable after the local collection connector is added.</span><span>Keolgen Signal Desk <i></i> Keep source and collection date attached</span></footer>
+        </section>
+
+        <section class="view" id="view-reels" data-title="Creator posts">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>CREATOR INTELLIGENCE <span class="badge badge-reference">REFERENCE CAPTURE</span></div><h1>Creator posts<span class="heading-period">.</span></h1><p class="page-description">Inspect the post, its opening hook, and the basis for each label.</p></div><button class="run-button" id="run-button-reels"><span>↻</span> Run research</button></div>
+          <div class="notice-bar compact-notice"><span class="notice-icon">i</span><span>Only the records visible in your screenshots are listed. Full downloaded videos and transcripts are not included in the reference capture.</span></div>
+          <div class="reel-toolbar"><div class="search-box"><span>⌕</span><input id="reel-search" type="search" placeholder="Search posts, accounts, tools…" /></div><div class="filter-controls"><select id="hook-filter" aria-label="Filter by hook"><option value="all">All hook styles</option></select><select id="sort-select" aria-label="Sort posts"><option value="views">Most views</option><option value="engagement">Most interactions</option><option value="score">Hook score</option><option value="recent">Most recent</option></select><button class="filter-button" id="clear-filters">Reset</button></div></div>
+          <div class="results-line"><span id="results-count">3 records</span><span>Reference source <b>·</b> 03 Jul 2026 <b>·</b> Video assets unavailable</span></div>
+          <div class="reel-grid" id="reel-grid"></div>
+          <footer class="page-footer"><span>Hook score is the source dashboard’s rating, not a Keolgen performance prediction.</span><span>Local workspace <i></i> Data provenance stays visible</span></footer>
+        </section>
+
+        <section class="view" id="view-repos" data-title="GitHub radar">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>BUILD RADAR <span class="badge badge-ready">READY TO CONNECT</span></div><h1>GitHub radar<span class="heading-period">.</span></h1><p class="page-description">Surface new tools, then decide what’s worth trying in your own projects.</p></div><button class="outline-button" id="repo-settings"><span>⌘</span> Search settings</button></div>
+          <div class="repo-summary-row"><div class="repo-summary"><span>RESULTS</span><b id="repo-result-total">0</b><small>from connected public search</small></div><div class="repo-summary"><span>LAST CHECK</span><b>Not run</b><small>No repo data imported yet</small></div><div class="repo-summary"><span>AI COST</span><b>No model calls</b><small>Summaries run only after selecting a repo</small></div></div>
+          <div class="repo-search-panel panel"><div class="repo-search-icon">⌘</div><div class="repo-search-content"><span class="panel-kicker">REPO DISCOVERY</span><h2>Look for tools to try, not tools to list.</h2><p>When connected, searches will rank recent repositories by growth, activity, and fit with your current builds. An LLM summary is optional and runs only on repos you choose to inspect.</p><div class="repo-query-row"><input id="repo-query" type="text" value="generative AI developer tools" aria-label="Repository search query" /><button id="repo-search-button" class="run-button">Search public repos <span>↗</span></button></div><span class="source-hint"><i></i> GitHub API connector is a placeholder; no credentials or network calls are active.</span></div></div>
+          <div class="empty-state repo-empty" id="repo-empty"><div class="empty-icon">⌘</div><h3>No repository research yet</h3><p>That’s intentional: this view contains no invented repo names, stars, or growth numbers. Connect public search when you’re ready.</p><button class="outline-button" id="pipeline-from-repos">View pipeline setup</button></div>
+          <footer class="page-footer"><span>Repo freshness and star deltas will use GitHub collection timestamps after connection.</span><span>Keolgen Signal Desk <i></i> Build what you understand</span></footer>
+        </section>
+
+        <section class="view" id="view-pipeline" data-title="Pipeline">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>LOCAL RESEARCH PIPELINE</div><h1>Spend tokens late<span class="heading-period">.</span></h1><p class="page-description">Collect cheaply. Gate on evidence. Spend on the posts that clear it.</p></div><button class="run-button" id="pipeline-run-button"><span>↻</span> Run research</button></div>
+          <div class="pipeline-note"><span class="note-symbol">↘</span><div><b>Cost-aware by design</b><p>Deduplicate before processing. Score metadata first. Transcribe only posts above the gate. Send only passed transcripts to Perplexity for tool research. No provider calls run until credentials are configured.</p></div></div>
+          <div class="pipeline-stages" id="pipeline-stages"></div>
+          <div class="panel gate-panel"><div class="panel-head"><div><span class="panel-kicker">QUALITY GATE</span><h3>Score before expensive steps</h3></div><span class="gate-pill">CURRENT THRESHOLD · 7/10</span></div><div class="gate-meter"><span></span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="gate-labels"><span>0 · skip</span><span>7 · pass to transcript</span><span>10</span></div><div class="gate-rules"><div><b>Collect & dedupe</b><span>Apify · once per account/run</span></div><div><b>Score metadata</b><span>Views relative to creator baseline, freshness, engagement</span></div><div><b>Transcribe pass only</b><span>Scribe · only when score ≥ 7</span></div><div><b>Research tools pass only</b><span>Perplexity · only when transcript mentions a tool</span></div></div></div>
+          <div class="provider-grid" id="provider-grid"></div>
+          <div class="panel workflow-log"><div class="panel-head"><div><span class="panel-kicker">LATEST RUN</span><h3>Run activity</h3></div><span class="run-status"><i></i> NOT STARTED</span></div><div class="empty-log"><span>↻</span><div><b>No research runs yet</b><p>Add credentials to enable scraping. Your reference snapshot remains available for UI review.</p></div></div></div>
+          <footer class="page-footer"><span>Target cost and time are benchmarks to evaluate, not guaranteed results.</span><span>Local workspace <i></i> Secrets stay on this machine</span></footer>
+        </section>
+
+        <section class="view" id="view-ideas" data-title="Keolgen ideas">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>BUILD NOTES → CONTENT</div><h1>Keolgen ideas<span class="heading-period">.</span></h1><p class="page-description">A signal becomes a post when it meets a real build, result, or lesson.</p></div><button class="outline-button" id="add-idea-button"><span>＋</span> Add idea</button></div>
+          <div class="idea-principle"><span class="principle-mark">✳</span><div><b>“Cool generation / building”</b><p>Faceless. Useful. Specific to what Keolgen actually tried. No forced follow ask; a free resource can be an honest optional exchange.</p></div></div>
+          <div class="idea-columns"><div class="idea-column"><div class="column-heading"><span class="column-dot blue-dot"></span><b>Signals to explore</b><span id="idea-signal-count">2</span></div><div id="signal-ideas"></div></div><div class="idea-column"><div class="column-heading"><span class="column-dot green-dot"></span><b>My experiments</b><span>0</span></div><div class="idea-empty"><span>↗</span><p>Log what you actually build here. Ideas move into drafts once there’s a real experiment or result to show.</p><button id="add-experiment" class="text-link">Add a build note +</button></div></div></div>
+          <footer class="page-footer"><span>AI can draft structure and captions; claims and outcomes need your check.</span><span>Keolgen Signal Desk <i></i> Build first, explain clearly</span></footer>
+        </section>
+      </main>
+    </div>
+    <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true"><section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close post details">×</button><div id="modal-content"></div></section></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
